@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <defs>
+    <radialGradient id="sealBg" cx="42%" cy="38%" r="60%">
+      <stop offset="0%" stop-color="#196b4d"/>
+      <stop offset="55%" stop-color="#0b4631"/>
+      <stop offset="100%" stop-color="#05261a"/>
+    </radialGradient>
+    <radialGradient id="rimGold" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#fff0b8"/>
+      <stop offset="45%" stop-color="#d4af37"/>
+      <stop offset="100%" stop-color="#8a6518"/>
+    </radialGradient>
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+  <g filter="url(#softShadow)">
+    <path d="M150,12 C166,12 175,22 190,22 C205,22 217,18 230,28 C243,38 245,52 257,62 C269,72 280,82 282,98 C284,114 275,126 278,142 C281,158 290,170 284,186 C278,202 266,210 262,225 C258,240 256,256 242,265 C228,274 214,270 199,277 C184,284 170,290 153,288 C136,286 125,277 109,278 C93,279 78,282 65,272 C52,262 50,247 38,236 C26,225 16,214 16,198 C16,182 25,169 22,153 C19,137 10,124 16,108 C22,92 34,85 38,70 C42,55 46,39 60,31 C74,23 88,28 103,21 C118,14 134,12 150,12 Z" fill="url(#sealBg)" stroke="url(#rimGold)" stroke-width="5"/>
+    <circle cx="150" cy="150" r="110" fill="none" stroke="url(#rimGold)" stroke-width="2.5" stroke-dasharray="6 4" opacity="0.85"/>
+    <circle cx="150" cy="150" r="98" fill="none" stroke="url(#rimGold)" stroke-width="3"/>
+    <circle cx="150" cy="150" r="88" fill="none" stroke="url(#rimGold)" stroke-width="1.2" opacity="0.7"/>
+    <!-- 8-point Islamic star ring accents -->
+    <g stroke="url(#rimGold)" stroke-width="1.5" fill="none" opacity="0.65">
+      <circle cx="150" cy="46" r="4"/><circle cx="150" cy="254" r="4"/>
+      <circle cx="46" cy="150" r="4"/><circle cx="254" cy="150" r="4"/>
+      <circle cx="76" cy="76" r="3.5"/><circle cx="224" cy="76" r="3.5"/>
+      <circle cx="76" cy="224" r="3.5"/><circle cx="224" cy="224" r="3.5"/>
+    </g>
+  </g>
+</svg>

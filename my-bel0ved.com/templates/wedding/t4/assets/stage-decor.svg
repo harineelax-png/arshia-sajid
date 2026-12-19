@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="stGold" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#d4af37" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#8b6214" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+  <path d="M80,480 L80,220 Q80,95 400,30 Q720,95 720,220 L720,480" fill="none" stroke="url(#stGold)" stroke-width="6"/>
+  <path d="M120,480 L120,235 Q120,125 400,65 Q680,125 680,235 L680,480" fill="none" stroke="url(#stGold)" stroke-width="3"/>
+  <!-- Hanging lanterns -->
+  <line x1="210" y1="120" x2="210" y2="180" stroke="url(#stGold)" stroke-width="2"/>
+  <path d="M195,180 L225,180 L230,215 L210,235 L190,215 Z" fill="url(#stGold)"/>
+  <line x1="590" y1="120" x2="590" y2="180" stroke="url(#stGold)" stroke-width="2"/>
+  <path d="M575,180 L605,180 L610,215 L590,235 L570,215 Z" fill="url(#stGold)"/>
+</svg>

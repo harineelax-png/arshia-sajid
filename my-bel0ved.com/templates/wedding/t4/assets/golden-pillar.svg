@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 600">
+  <defs>
+    <linearGradient id="pilG" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b6214"/>
+      <stop offset="50%" stop-color="#f3d87d"/>
+      <stop offset="100%" stop-color="#8b6214"/>
+    </linearGradient>
+  </defs>
+  <rect x="45" y="140" width="90" height="420" fill="none" stroke="url(#pilG)" stroke-width="3" opacity="0.45"/>
+  <rect x="58" y="155" width="64" height="390" fill="none" stroke="url(#pilG)" stroke-width="1.5" opacity="0.35"/>
+  <path d="M35,140 Q90,30 145,140 Z" fill="none" stroke="url(#pilG)" stroke-width="3" opacity="0.5"/>
+  <rect x="30" y="560" width="120" height="24" rx="4" fill="none" stroke="url(#pilG)" stroke-width="2.5" opacity="0.45"/>
+</svg>

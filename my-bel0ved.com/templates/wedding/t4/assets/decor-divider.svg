@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 80">
+  <defs>
+    <linearGradient id="divGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c9972c" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#c9972c"/>
+      <stop offset="50%" stop-color="#f3d87d"/>
+      <stop offset="80%" stop-color="#c9972c"/>
+      <stop offset="100%" stop-color="#c9972c" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <line x1="20" y1="40" x2="275" y2="40" stroke="url(#divGold)" stroke-width="2"/>
+  <line x1="405" y1="40" x2="660" y2="40" stroke="url(#divGold)" stroke-width="2"/>
+  <path d="M285,40 Q310,16 340,40 Q370,16 395,40 Q370,64 340,40 Q310,64 285,40 Z" fill="none" stroke="#c9972c" stroke-width="2.2"/>
+  <polygon points="340,22 346,34 358,40 346,46 340,58 334,46 322,40 334,34" fill="#c9972c"/>
+  <circle cx="265" cy="40" r="4" fill="#c9972c"/>
+  <circle cx="415" cy="40" r="4" fill="#c9972c"/>
+</svg>

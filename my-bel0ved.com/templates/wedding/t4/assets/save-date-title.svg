@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 220">
+  <defs>
+    <linearGradient id="sdGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7e39c"/>
+      <stop offset="50%" stop-color="#c9972c"/>
+      <stop offset="100%" stop-color="#8b6214"/>
+    </linearGradient>
+  </defs>
+  <path d="M90,110 Q150,45 300,45 Q450,45 510,110 Q450,175 300,175 Q150,175 90,110 Z" fill="none" stroke="url(#sdGold)" stroke-width="2.5" opacity="0.65"/>
+  <path d="M115,110 Q165,58 300,58 Q435,58 485,110 Q435,162 300,162 Q165,162 115,110 Z" fill="none" stroke="url(#sdGold)" stroke-width="1.2" opacity="0.5"/>
+  <text x="300" y="96" text-anchor="middle" font-family="'Cormorant Garamond', Georgia, serif" font-size="22" letter-spacing="6" fill="#8b6214">SAVE THE DATE</text>
+  <text x="300" y="138" text-anchor="middle" font-family="'Great Vibes', 'Pinyon Script', Georgia, serif" font-size="44" fill="#0d4a34">Nikah-e-Masnoon</text>
+  <polygon points="300,26 304,35 313,35 306,40 308,49 300,44 292,49 294,40 287,35 296,35" fill="url(#sdGold)"/>
+</svg>
