@@ -1,9 +1,7 @@
 name = "arshia-sajid"
+main = "_worker.js"
 compatibility_date = "2026-12-19"
 
 [assets]
 directory = "./my-bel0ved.com"
 binding = "ASSETS"
-
-# Tell Wrangler to use the _worker.js file
-main = "_worker.js"
