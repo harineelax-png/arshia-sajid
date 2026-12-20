@@ -1480,13 +1480,31 @@
     lineEl.innerHTML = '';
     lineEl.classList.add('wed4-drop-line');
 
-    Array.from(text).forEach(function (ch, i) {
-      var span = document.createElement('span');
-      span.className = 'wed4-drop-letter';
-      span.textContent = ch === ' ' ? '\u00a0' : ch;
-      var delay = options.baseDelay + i * options.stepDelay + randomInRange(0, options.jitter || 0);
-      span.style.setProperty('--delay', delay.toFixed(0) + 'ms');
-      lineEl.appendChild(span);
+    var charIndex = 0;
+    text.split(' ').forEach(function (word, wIdx, words) {
+      var wordSpan = document.createElement('span');
+      wordSpan.className = 'wed4-name-word';
+      wordSpan.style.display = 'inline-block';
+      wordSpan.style.whiteSpace = 'nowrap';
+      Array.from(word).forEach(function (ch) {
+        var span = document.createElement('span');
+        span.className = 'wed4-drop-letter';
+        span.textContent = ch;
+        var delay = options.baseDelay + charIndex * options.stepDelay + randomInRange(0, options.jitter || 0);
+        span.style.setProperty('--delay', delay.toFixed(0) + 'ms');
+        wordSpan.appendChild(span);
+        charIndex += 1;
+      });
+      lineEl.appendChild(wordSpan);
+      if (wIdx < words.length - 1) {
+        var space = document.createElement('span');
+        space.className = 'wed4-drop-letter';
+        space.textContent = '\u00a0';
+        var delay = options.baseDelay + charIndex * options.stepDelay;
+        space.style.setProperty('--delay', delay.toFixed(0) + 'ms');
+        lineEl.appendChild(space);
+        charIndex += 1;
+      }
     });
 
     requestAnimationFrame(function () {

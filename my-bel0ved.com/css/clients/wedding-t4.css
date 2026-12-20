@@ -3715,3 +3715,28 @@ body.wed4-simple-couple .wed4-parent-line + .wed4-parent-line::before {
     max-width: 90vw;
   }
 }
+
+
+/* ── Hero couple names single-line & clear serif capital A ── */
+.wed4-muslim-theme .wed4-hero-section .wed4-name-line {
+  font-family: var(--wed4-font-serif);
+  font-style: italic;
+  font-weight: 600;
+  font-size: clamp(1.38rem, 4.5vw, 2.3rem);
+  line-height: 1.2;
+  min-height: 1.4em;
+  white-space: nowrap;
+  flex-wrap: nowrap;
+  letter-spacing: 0.01em;
+}
+
+.wed4-muslim-theme .wed4-name-groom,
+.wed4-muslim-theme .wed4-name-bride {
+  transform: none;
+}
+
+@media (max-width: 480px) {
+  .wed4-muslim-theme .wed4-hero-section .wed4-name-line {
+    font-size: clamp(1.15rem, 5.2vw, 1.65rem);
+  }
+}
